@@ -1,0 +1,7 @@
+Accepted mail from alice@test.com to ['bob@test.com']
+Accepted mail from alice@test.com to ['bob@test.com']
+Blocked mail from eve@bad.com (blacklisted domain)
+Accepted mail from alice@test.com to ['bob@test.com']
+Blocked mail from eve@bad.com (blacklisted domain)
+Accepted mail from alice@test.com to ['bob@test.com']
+Blocked mail from eve@bad.com (blacklisted domain)
